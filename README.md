@@ -1,0 +1,1 @@
+This is where it all started. I didn't had any idea of this Github website. I just thought it to be something that is a paid serivce for showcasing of someone's own code. I was the beginning of my coding jounery. Over the year, I came to know many things about coding and new concepts as well.
